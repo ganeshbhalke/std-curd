@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+   <title>Std-Todo</title>
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+   
+   <link rel="stylesheet" href="./assets/css/style.css">
+   
+</head>
+<body>
+<header class="bg-primary text-white  text-center p-4 mb-5">
+  <h3 class="m-0">Student-Todo-CRUD</h3>
+  </header>
+  <h4 class="head">* STUDENT FORM *</h4>
+  <div class="container-fluid">
+    <div class="row">
+	 <div class="col-md-4 offset-4  md-mb-0">
+	    <div class="card">
+		  <div class="card-body">
+		    <form id="stdForm">
+			  <div class="form-group">
+			    <label for="fname"> First Name <sup>*</sup></label>
+				<input type="text" class="form-control" id="fname" required>
+               </div>
+			   <div class="form-group">
+			    <label for="lname"> Last Name <sup>*</sup></label>
+				<input type="text" class="form-control" id="lname" required>
+               </div>
+			   <div class="form-group">
+			    <label for="">Email <sup>*</sup></label>
+				<input type="text" class="form-control" id="email" required>
+               </div>
+			   <div class="form-group">
+			    <label for="contact">Contact No <sup>*</sup></label>
+				<input type="text" class="form-control" id="contact" required>
+               </div>
+			   
+			   <button  type="submit" class="btn btn-outline-primary btn-sm btn-block" id="addStdBtn">Add Student</button>
+			   <button type="button" class="btn btn-outline-success btn-sm btn-block d-none" id="updateStdBtn">Update Student</button>
+
+           </form>
+            </div>
+          </div>
+        </div>
+        </div>
+        </div>
+		<h2 class="head">* STUDENT LIST *</h2>
+<div class="container-fluid mt-4">	
+<div class="row">	
+ <div class="col-md-8 offset-2">
+    <div class="card">
+	  <div class="card-body">
+	    <table class="table table-bordered text-center">
+		  <thead>
+		     <tr>
+			   <th>Sr.No</th>
+			   <th>First Name</th>
+			   <th>Last Name</th>
+			   <th>Email.ID</th>
+			   <th>Contact</th>
+			   <th>Edit</th>
+			   <th>Remove</th>
+		     </tr>
+		  </thead>
+		  <tbody id="stdcontainer">
+		  <tr>
+		    <td>1</td>
+		    <td>ganesh </td>
+		    <td> bhalke</td>
+		    <td>ganesh75@gmail.com</td>
+		    <td>9322917510</td>
+		    <td>
+			<i role="button" class="fa-solid fa-pen-to-square text-success" onclick="onEdit()"></i>
+			</td>
+		    <td>
+		    <i  role="button" class="fa-solid fa-trash text-danger" onclick="onRemove()"></i>
+			</td>
+		  </tr>
+		  </tbody>
+		  <!-- <tbody id="stdcontainer"> -->
+		  <!-- <tr> -->
+		    <!-- <td>1</td> -->
+		    <!-- <td>ganesh bhalke</td> -->
+		    <!-- <td>ganesh75@gmail.com</td> -->
+		    <!-- <td>9322917510</td> -->
+		    <!-- <td> -->
+			<!-- <i role="button" class="fa-solid fa-pen-to-square text-success"></i> -->
+			<!-- </td> -->
+		    <!-- <td> -->
+		    <!-- <i  role="button" class="fa-solid fa-trash text-danger"></i> -->
+			<!-- </td> -->
+		  <!-- </tr> -->
+		  <!-- </tbody> -->
+		</table>
+		</div>
+	  </div>
+    </div>
+</div>
+</div>
+
+<script src="./assets/js/app.js"></script>
+</body>
+</html>
